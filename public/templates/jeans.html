@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jeans Collection - E-Shop</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+body{
+    background:#f4f6f9;
+    font-family:Segoe UI;
+}
+
+.header{
+    background:linear-gradient(135deg,#0d6efd,#6610f2);
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+.header h1{
+    margin:0;
+    font-weight:700;
+}
+
+.container{
+    margin-top:30px;
+}
+
+/* PRODUCT CARD */
+.product-card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.product-card:hover{
+    transform:translateY(-5px);
+}
+
+.product-img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.product-body{
+    padding:15px;
+}
+
+.product-title{
+    font-size:18px;
+    font-weight:600;
+}
+
+.price{
+    color:#198754;
+    font-size:20px;
+    font-weight:700;
+    margin:10px 0;
+}
+
+/* BUTTONS */
+.btn-cart{
+    background:#ffc107;
+    border:none;
+    padding:8px 12px;
+    border-radius:8px;
+    font-weight:600;
+    width:100%;
+    margin-bottom:8px;
+}
+
+.btn-cart:hover{
+    background:#e0a800;
+}
+
+.btn-buy{
+    background:#dc3545;
+    border:none;
+    padding:8px 12px;
+    border-radius:8px;
+    font-weight:600;
+    color:white;
+    width:100%;
+}
+
+.btn-buy:hover{
+    background:#bb2d3b;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <h1>👖 Premium Jeans Collection</h1>
+    <p>Explore top branded jeans for men & women</p>
+</div>
+
+<div class="container">
+    <div class="row g-4">
+
+        <!-- PRODUCT 1 -->
+        <div class="col-md-3">
+            <div class="product-card">
+
+                <img class="product-img" src="https://images.unsplash.com/photo-1542272604-787c3835535d" alt="Levi's Jeans">
+
+                <div class="product-body">
+                    <div class="product-title">Levi's Slim Fit Jeans</div>
+                    <div class="price">₹2,499</div>
+<div class="buttons">
+    <form action="/buy/" method="POST">
+        {% csrf_token %}
+        <input type="hidden" name="product_id" value="40">
+        <button type="submit" class="btn-buy">Buy Now</button>
+    </form>
+
+    <form action="/cart/add/" method="POST">
+        {% csrf_token %}
+        <input type="hidden" name="product_id" value="40">
+        <button type="submit" class="btn-cart">Add Cart</button>
+    </form>
+</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PRODUCT 2 -->
+        <div class="col-md-3">
+            <div class="product-card">
+
+                <img class="product-img" src="https://images.unsplash.com/photo-1602293589930-45aad59ba3ab" alt="Denim Jeans">
+
+                <div class="product-body">
+                    <div class="product-title">Wrangler Regular Fit</div>
+                    <div class="price">₹1,999</div>
+
+                    <<div class="buttons">
+    <form action="/buy/" method="POST">
+        {% csrf_token %}
+        <input type="hidden" name="product_id" value="41">
+        <button type="submit" class="btn-buy">Buy Now</button>
+    </form>
+
+    <form action="/cart/add/" method="POST">
+        {% csrf_token %}
+        <input type="hidden" name="product_id" value="41">
+        <button type="submit" class="btn-cart">Add Cart</button>
+    </form>
+</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PRODUCT 3 -->
+        <div class="col-md-3">
+            <div class="product-card">
+
+                <img class="product-img" src="https://images.unsplash.com/photo-1582418702059-97ebafb35d09" alt="Black Jeans">
+
+                <div class="product-body">
+                    <div class="product-title">Lee Black Denim</div>
+                    <div class="price">₹2,199</div>
+
+                    <div class="buttons">
+    <form action="/buy/" method="POST">
+        {% csrf_token %}
+        <input type="hidden" name="product_id" value="42">
+        <button type="submit" class="btn-buy">Buy Now</button>
+    </form>
+
+    <form action="/cart/add/" method="POST">
+        {% csrf_token %}
+        <input type="hidden" name="product_id" value="42">
+        <button type="submit" class="btn-cart">Add Cart</button>
+    </form>
+</div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- PRODUCT 4 -->
+        <div class="col-md-3">
+            <div class="product-card">
+
+                <img class="product-img" src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246" alt="Blue Jeans">
+
+                <div class="product-body">
+                    <div class="product-title">Pepe Jeans Blue Fit</div>
+                    <div class="price">₹2,799</div>
+
+                    <div class="buttons">
+    <form action="/buy/" method="POST">
+        {% csrf_token %}
+        <input type="hidden" name="product_id" value="43">
+        <button type="submit" class="btn-buy">Buy Now</button>
+    </form>
+
+    <form action="/cart/add/" method="POST">
+        {% csrf_token %}
+        <input type="hidden" name="product_id" value="43">
+        <button type="submit" class="btn-cart">Add Cart</button>
+    </form>
+</div>
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+<div class="bottom-back">
+    <a href="/home/">
+        <i class="fa fa-arrow-left"></i> Back to Previous Page
+    </a>
+</div>
+</body>
+</html>

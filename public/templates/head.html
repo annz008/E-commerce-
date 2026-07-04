@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireless Headphones Store</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#f5f5f5;
+        }
+
+        header{
+            background:#111;
+            color:white;
+            text-align:center;
+            padding:25px;
+        }
+
+        .container{
+            width:90%;
+            margin:40px auto;
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+            gap:30px;
+        }
+
+        .card{
+            background:white;
+            border-radius:15px;
+            overflow:hidden;
+            box-shadow:0 5px 15px rgba(0,0,0,0.2);
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-8px);
+        }
+
+        .card img{
+            width:100%;
+            height:250px;
+            object-fit:cover;
+        }
+
+        .card-body{
+            padding:20px;
+            text-align:center;
+        }
+
+        .card-body h2{
+            color:#333;
+            margin-bottom:10px;
+        }
+
+        .price{
+            color:#e63946;
+            font-size:24px;
+            font-weight:bold;
+            margin-bottom:15px;
+        }
+
+        .description{
+            color:#666;
+            margin-bottom:20px;
+        }
+
+        .btn{
+            width:180px;
+            padding:12px;
+            border:none;
+            border-radius:8px;
+            color:white;
+            font-weight:bold;
+            cursor:pointer;
+            margin:5px 0;
+        }
+
+        .buy-btn{
+            background:#28a745;
+        }
+
+        .cart-btn{
+            background:#007bff;
+        }
+
+        .back-btn{
+            background:#333;
+            text-decoration:none;
+            display:inline-block;
+            padding:12px 20px;
+            border-radius:8px;
+            color:white;
+            margin:20px;
+        }
+
+        footer{
+            background:#111;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🎧 Wireless Headphones Collection</h1>
+    <p>Top Brands at Best Prices</p>
+</header>
+
+<div style="text-align:center;">
+    <a href="/home/" class="back-btn">⬅ Back</a>
+</div>
+<div class="container">
+
+    <!-- Sony -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e" alt="Sony Headphones">
+
+        <div class="card-body">
+            <h2>Sony WH-1000XM5</h2>
+            <p class="price">₹29,999</p>
+            <p class="description">
+                Premium wireless headphones with industry-leading noise cancellation.
+            </p>
+
+            <form action="/buy/" method="POST" style="display:inline;">
+        {% csrf_token %}
+        <input type="hidden" name="product_id" value="18">
+        <button type="submit" class="btn buy-btn">Buy Now</button>
+    </form>
+
+            <form action="/cart/add/" method="POST">
+                {% csrf_token %}
+                <input type="hidden" name="product_id" value="18">
+                <button type="submit" class="btn cart-btn">Add to Cart</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- JBL -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1546435770-a3e426bf472b" alt="JBL Headphones">
+
+        <div class="card-body">
+            <h2>JBL Tune 760NC</h2>
+            <p class="price">₹7,999</p>
+            <p class="description">
+                Active noise cancellation with powerful JBL Pure Bass sound.
+            </p>
+
+           <form action="/buy/" method="POST" style="display:inline;">
+        {% csrf_token %}
+        <input type="hidden" name="product_id" value="19">
+        <button type="submit" class="btn buy-btn">Buy Now</button>
+    </form>
+
+            <form action="/cart/add/" method="POST">
+                {% csrf_token %}
+                <input type="hidden" name="product_id" value="19">
+                <button type="submit" class="btn cart-btn">Add to Cart</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- boAt -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1484704849700-f032a568e944" alt="boAt Headphones">
+
+        <div class="card-body">
+            <h2>boAt Rockerz 550</h2>
+            <p class="price">₹2,499</p>
+            <p class="description">
+                Stylish wireless headphones with deep bass and long battery life.
+            </p>
+
+           <form action="/buy/" method="POST" style="display:inline;">
+        {% csrf_token %}
+        <input type="hidden" name="product_id" value="20">
+        <button type="submit" class="btn buy-btn">Buy Now</button>
+    </form>
+
+            <form action="/cart/add/" method="POST">
+                {% csrf_token %}
+                <input type="hidden" name="product_id" value="20">
+                <button type="submit" class="btn cart-btn">Add to Cart</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Apple -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1572536147248-ac59a8abfa4b" alt="Apple AirPods Max">
+
+        <div class="card-body">
+            <h2>Apple AirPods Max</h2>
+            <p class="price">₹59,900</p>
+            <p class="description">
+                High-fidelity audio with active noise cancellation and spatial sound.
+            </p>
+
+           <form action="/buy/" method="POST" style="display:inline;">
+        {% csrf_token %}
+        <input type="hidden" name="product_id" value="21">
+        <button type="submit" class="btn buy-btn">Buy Now</button>
+    </form>
+
+            <form action="/cart/add/" method="POST">
+                {% csrf_token %}
+                <input type="hidden" name="product_id" value="21">
+                <button type="submit" class="btn cart-btn">Add to Cart</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Bose -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1504274066651-8d31a536b11a" alt="Bose Headphones">
+
+        <div class="card-body">
+            <h2>Bose QuietComfort 45</h2>
+            <p class="price">₹27,999</p>
+            <p class="description">
+                World-class noise cancellation with superior comfort.
+            </p>
+
+           <form action="/buy/" method="POST" style="display:inline;">
+        {% csrf_token %}
+        <input type="hidden" name="product_id" value="22">
+        <button type="submit" class="btn buy-btn">Buy Now</button>
+    </form>
+
+            <form action="/cart/add/" method="POST">
+                {% csrf_token %}
+                <input type="hidden" name="product_id" value="22">
+                <button type="submit" class="btn cart-btn">Add to Cart</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Samsung -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90" alt="Samsung Headphones">
+
+        <div class="card-body">
+            <h2>Samsung Level On Pro</h2>
+            <p class="price">₹12,999</p>
+            <p class="description">
+                Premium wireless headphones with comfortable ear cushions.
+            </p>
+
+            <form action="/buy/" method="POST" style="display:inline;">
+        {% csrf_token %}
+        <input type="hidden" name="product_id" value="23">
+        <button type="submit" class="btn buy-btn">Buy Now</button>
+    </form>
+
+            <form action="/cart/add/" method="POST">
+                {% csrf_token %}
+                <input type="hidden" name="product_id" value="23">
+                <button type="submit" class="btn cart-btn">Add to Cart</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Skullcandy -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1518444065439-e933c06ce9cd" alt="Skullcandy Headphones">
+
+        <div class="card-body">
+            <h2>Skullcandy Hesh ANC</h2>
+            <p class="price">₹10,999</p>
+            <p class="description">
+                Wireless headphones with active noise cancellation and deep bass.
+            </p>
+
+            <form action="/buy/" method="POST" style="display:inline;">
+        {% csrf_token %}
+        <input type="hidden" name="product_id" value="24">
+        <button type="submit" class="btn buy-btn">Buy Now</button>
+    </form>
+
+            <form action="/cart/add/" method="POST">
+                {% csrf_token %}
+                <input type="hidden" name="product_id" value="24">
+                <button type="submit" class="btn cart-btn">Add to Cart</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Sennheiser -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e" alt="Sennheiser Headphones">
+
+        <div class="card-body">
+            <h2>Sennheiser Momentum 4</h2>
+            <p class="price">₹34,999</p>
+            <p class="description">
+                Audiophile-grade wireless headphones with premium sound quality.
+            </p>
+
+          <form action="/buy/" method="POST" style="display:inline;">
+        {% csrf_token %}
+        <input type="hidden" name="product_id" value="25">
+        <button type="submit" class="btn buy-btn">Buy Now</button>
+    </form>
+
+            <form action="/cart/add/" method="POST">
+                {% csrf_token %}
+                <input type="hidden" name="product_id" value="25">
+                <button type="submit" class="btn cart-btn">Add to Cart</button>
+            </form>
+        </div>
+    </div>
+
+</div>
+</body>
+</html>

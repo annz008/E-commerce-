@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Returned Products</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+}
+
+/* Header */
+
+.header{
+    background:linear-gradient(135deg,#dc3545,#ff7b54);
+    padding:20px 50px;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+}
+
+.home-btn{
+    background:white;
+    color:#dc3545;
+    text-decoration:none;
+    padding:12px 20px;
+    border-radius:10px;
+    font-weight:600;
+}
+
+.home-btn:hover{
+    transform:translateY(-3px);
+}
+
+/* Banner */
+
+.banner{
+    height:250px;
+    background:
+    linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url('https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1600');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+.banner h1{
+    font-size:55px;
+}
+
+.banner p{
+    font-size:20px;
+    margin-top:10px;
+}
+
+/* Container */
+
+.container{
+    width:90%;
+    max-width:1400px;
+    margin:40px auto;
+}
+
+.section-title{
+    font-size:35px;
+    text-align:center;
+    margin-bottom:30px;
+    color:#333;
+}
+
+/* Return Cards */
+
+.return-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+    gap:30px;
+}
+
+.return-card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.4s;
+}
+
+.return-card:hover{
+    transform:translateY(-8px);
+}
+
+.return-card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.return-details{
+    padding:20px;
+}
+
+.return-details h3{
+    margin-bottom:10px;
+    color:#333;
+}
+
+.price{
+    color:#dc3545;
+    font-size:22px;
+    font-weight:bold;
+    margin:10px 0;
+}
+
+.info{
+    color:#666;
+    margin:6px 0;
+}
+
+.status{
+    display:inline-block;
+    margin-top:10px;
+    padding:8px 15px;
+    border-radius:20px;
+    font-size:14px;
+    color:white;
+}
+
+.refunded{
+    background:#28a745;
+}
+
+.processing{
+    background:#ff9800;
+}
+
+.rejected{
+    background:#dc3545;
+}
+
+.buttons{
+    margin-top:15px;
+    display:flex;
+    gap:10px;
+}
+
+.btn{
+    flex:1;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    color:white;
+    cursor:pointer;
+    font-weight:600;
+}
+
+.track-btn{
+    background:#0d6efd;
+}
+
+.invoice-btn{
+    background:#28a745;
+}
+
+/* Statistics */
+
+.stats{
+    margin-top:50px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.stat-box{
+    background:white;
+    padding:25px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.stat-box i{
+    font-size:40px;
+    color:#dc3545;
+    margin-bottom:15px;
+}
+
+.stat-box h2{
+    color:#333;
+}
+
+/* Footer */
+
+.footer{
+    margin-top:60px;
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+
+.header{
+    padding:20px;
+}
+
+.banner h1{
+    font-size:35px;
+}
+
+.buttons{
+    flex-direction:column;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo">
+        <i class="fas fa-undo"></i> Returned Products
+    </div>
+
+    <a href="/home/" class="home-btn">
+        <i class="fas fa-home"></i> Back Home
+    </a>
+</header>
+
+<section class="banner">
+    <div>
+        <h1>Returned Orders</h1>
+        <p>Track all your returned products and refund status</p>
+    </div>
+</section>
+
+<div class="container">
+
+    <h2 class="section-title">Return History</h2>
+
+    <div class="return-grid">
+
+        <!-- Return 1 -->
+        <div class="return-card">
+
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800">
+
+            <div class="return-details">
+                <h3>Wireless Headphones</h3>
+
+                <p class="price">₹2,499</p>
+
+                <p class="info"><strong>Order ID:</strong> #ORD1025</p>
+                <p class="info"><strong>Return Date:</strong> 12 June 2026</p>
+                <p class="info"><strong>Reason:</strong> Defective Product</p>
+
+                <span class="status refunded">
+                    Refund Completed
+                </span>
+
+                <div class="buttons">
+                    <button class="btn track-btn">Track Return</button>
+                    <button class="btn invoice-btn">View Refund</button>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Return 2 -->
+        <div class="return-card">
+
+            <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=800">
+
+            <div class="return-details">
+                <h3>Smart Watch Pro</h3>
+
+                <p class="price">₹4,999</p>
+
+                <p class="info"><strong>Order ID:</strong> #ORD1058</p>
+                <p class="info"><strong>Return Date:</strong> 10 June 2026</p>
+                <p class="info"><strong>Reason:</strong> Wrong Size</p>
+
+                <span class="status processing">
+                    Refund Processing
+                </span>
+
+                <div class="buttons">
+                    <button class="btn track-btn">Track Return</button>
+                    <button class="btn invoice-btn">View Refund</button>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Return 3 -->
+        <div class="return-card">
+
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800">
+
+            <div class="return-details">
+                <h3>Latest Smartphone</h3>
+
+                <p class="price">₹29,999</p>
+
+                <p class="info"><strong>Order ID:</strong> #ORD1085</p>
+                <p class="info"><strong>Return Date:</strong> 08 June 2026</p>
+                <p class="info"><strong>Reason:</strong> Return Window Expired</p>
+
+                <span class="status rejected">
+                    Return Rejected
+                </span>
+
+                <div class="buttons">
+                    <button class="btn track-btn">View Details</button>
+                    <button class="btn invoice-btn">Support</button>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Summary -->
+
+    <div class="stats">
+
+        <div class="stat-box">
+            <i class="fas fa-box-open"></i>
+            <h2>12</h2>
+            <p>Total Returns</p>
+        </div>
+
+        <div class="stat-box">
+            <i class="fas fa-money-bill-wave"></i>
+            <h2>₹18,500</h2>
+            <p>Refund Amount</p>
+        </div>
+
+        <div class="stat-box">
+            <i class="fas fa-check-circle"></i>
+            <h2>9</h2>
+            <p>Completed Refunds</p>
+        </div>
+
+        <div class="stat-box">
+            <i class="fas fa-clock"></i>
+            <h2>3</h2>
+            <p>Pending Returns</p>
+        </div>
+
+    </div>
+
+</div>
+
+
+
+</body>
+</html>

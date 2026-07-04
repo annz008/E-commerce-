@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Orders</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+}
+
+.header{
+    background:linear-gradient(135deg,#0d6efd,#00c6ff);
+    color:white;
+    padding:20px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.header h1{
+    font-size:28px;
+}
+
+.home-btn{
+    text-decoration:none;
+    color:#0d6efd;
+    background:white;
+    padding:10px 18px;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.container{
+    max-width:1200px;
+    margin:30px auto;
+    padding:20px;
+}
+
+.order-card{
+    background:white;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    margin-bottom:25px;
+    overflow:hidden;
+}
+
+.order-header{
+    background:#f8f9fa;
+    padding:15px 25px;
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    border-bottom:1px solid #eee;
+}
+
+.order-body{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    padding:20px;
+    flex-wrap:wrap;
+}
+
+.order-body img{
+    width:120px;
+    height:120px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.product-details{
+    flex:1;
+}
+
+.product-details h3{
+    margin-bottom:10px;
+    color:#333;
+}
+
+.product-details p{
+    color:#666;
+    margin:5px 0;
+}
+
+.price{
+    color:#0d6efd;
+    font-weight:bold;
+    font-size:18px;
+}
+
+.status{
+    padding:8px 15px;
+    border-radius:20px;
+    color:white;
+    font-size:14px;
+}
+
+.delivered{
+    background:#28a745;
+}
+
+.shipped{
+    background:#ff9800;
+}
+
+.processing{
+    background:#0d6efd;
+}
+
+.actions{
+    margin-top:15px;
+}
+
+.actions a{
+    text-decoration:none;
+    padding:10px 15px;
+    border-radius:8px;
+    margin-right:10px;
+    color:white;
+}
+
+.track{
+    background:#0d6efd;
+}
+
+.invoice{
+    background:#28a745;
+}
+
+@media(max-width:768px){
+
+.order-body{
+    flex-direction:column;
+    text-align:center;
+}
+
+.order-header{
+    flex-direction:column;
+    gap:10px;
+}
+}
+</style>
+
+</head>
+<body>
+
+<div class="header">
+    <h1><i class="fas fa-box"></i> My Orders</h1>
+
+    <a href="/home/" class="home-btn">
+        <i class="fas fa-home"></i> Back to Home
+    </a>
+</div>
+
+<div class="container">
+
+    <!-- Order 1 -->
+    <div class="order-card">
+
+        <div class="order-header">
+            <div>
+                <strong>Order ID:</strong> #ORD1001
+            </div>
+
+            <div>
+                <strong>Ordered On:</strong> 12 June 2026
+            </div>
+
+            <div>
+                <span class="status delivered">
+                    Delivered
+                </span>
+            </div>
+        </div>
+
+        <div class="order-body">
+
+           <div class="product">
+
+           <img src="{{ product.image.url }}" alt="{{ product.name }}">
+
+            <div class="product-info">
+                <h3>{{ product.name }}</h3>
+                <p>{{ product.description }}</p>
+                <div class="price">
+                    ₹{{ product.price }}
+                </div>
+            </div>
+
+            <div class="product-details">
+                <h3>Wireless Bluetooth Headphones</h3>
+                <p>Premium Noise Cancellation</p>
+                <p class="price">₹2,499</p>
+
+                <div class="actions">
+                    <a href="#" class="track">
+                        Track Order
+                    </a>
+
+                    <a href="#" class="invoice">
+                        Download Invoice
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Order 2 -->
+    <div class="order-card">
+
+        <div class="order-header">
+            <div>
+                <strong>Order ID:</strong> #ORD1002
+            </div>
+
+            <div>
+                <strong>Ordered On:</strong> 10 June 2026
+            </div>
+
+            <div>
+                <span class="status shipped">
+                    Shipped
+                </span>
+            </div>
+        </div>
+
+        <div class="order-body">
+
+            <img src="https://via.placeholder.com/120" alt="Product">
+
+            <div class="product-details">
+                <h3>Smart Watch Pro</h3>
+                <p>Fitness & Health Tracker</p>
+                <p class="price">₹4,999</p>
+
+                <div class="actions">
+                    <a href="#" class="track">
+                        Track Order
+                    </a>
+
+                    <a href="#" class="invoice">
+                        Download Invoice
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Order 3 -->
+    <div class="order-card">
+
+        <div class="order-header">
+            <div>
+                <strong>Order ID:</strong> #ORD1003
+            </div>
+
+            <div>
+                <strong>Ordered On:</strong> 08 June 2026
+            </div>
+
+            <div>
+                <span class="status processing">
+                    Processing
+                </span>
+            </div>
+        </div>
+
+        <div class="order-body">
+
+            <img src="https://via.placeholder.com/120" alt="Product">
+
+            <div class="product-details">
+                <h3>Gaming Keyboard RGB</h3>
+                <p>Mechanical Keyboard</p>
+                <p class="price">₹1,999</p>
+
+                <div class="actions">
+                    <a href="#" class="track">
+                        Track Order
+                    </a>
+
+                    <a href="#" class="invoice">
+                        Download Invoice
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bluetooth Speakers Collection</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+body{
+    background:#f4f6f9;
+    font-family:'Segoe UI',sans-serif;
+}
+
+.header{
+    background:linear-gradient(135deg,#ff6b6b,#ff8e53);
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+.container{
+    margin-top:30px;
+}
+
+.product-card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.product-card:hover{
+    transform:translateY(-5px);
+}
+
+.product-img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.product-body{
+    padding:15px;
+}
+
+.product-title{
+    font-size:18px;
+    font-weight:600;
+}
+
+.price{
+    color:#198754;
+    font-size:20px;
+    font-weight:700;
+    margin:10px 0;
+}
+
+.btn-cart{
+    background:#ffc107;
+    border:none;
+    padding:10px;
+    border-radius:8px;
+    font-weight:600;
+    width:100%;
+    margin-bottom:8px;
+}
+
+.btn-buy{
+    background:#28a745;
+    border:none;
+    padding:10px;
+    border-radius:8px;
+    font-weight:600;
+    color:white;
+    width:100%;
+}
+
+.bottom-back{
+    text-align:center;
+    margin:40px;
+}
+
+.bottom-back a{
+    text-decoration:none;
+    background:#0d6efd;
+    color:white;
+    padding:12px 20px;
+    border-radius:8px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <h1>🔊 Bluetooth Speakers Collection</h1>
+    <p>Top Brands • Powerful Sound • Wireless Music</p>
+</div>
+
+<div class="container">
+<div class="row g-4">
+
+    <!-- Product 1 -->
+    <div class="col-md-3">
+        <div class="product-card">
+            <img class="product-img"
+            src="https://images.unsplash.com/photo-1545454675-3531b543be5d"
+            alt="JBL Speaker">
+
+            <div class="product-body">
+                <div class="product-title">JBL Flip 6 Speaker</div>
+                <div class="price">₹9,999</div>
+
+                <form action="/buy/" method="POST">
+                    {% csrf_token %}
+                    <input type="hidden" name="product_id" value="52">
+                    <button class="btn-buy" type="submit">
+                        <i class="fa fa-bolt"></i> Buy Now
+                    </button>
+                </form>
+
+                <br>
+
+                <form action="/cart/add/" method="POST">
+                    {% csrf_token %}
+                    <input type="hidden" name="product_id" value="52">
+                    <button class="btn-cart" type="submit">
+                        <i class="fa fa-cart-plus"></i> Add Cart
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="col-md-3">
+        <div class="product-card">
+            <img class="product-img"
+            src="https://images.unsplash.com/photo-1512446816042-444d64126727"
+            alt="Sony Speaker">
+
+            <div class="product-body">
+                <div class="product-title">Sony SRS-XB23</div>
+                <div class="price">₹8,499</div>
+
+                <form action="/buy/" method="POST">
+                    {% csrf_token %}
+                    <input type="hidden" name="product_id" value="53">
+                    <button class="btn-buy" type="submit">
+                        <i class="fa fa-bolt"></i> Buy Now
+                    </button>
+                </form>
+
+                <br>
+
+                <form action="/cart/add/" method="POST">
+                    {% csrf_token %}
+                    <input type="hidden" name="product_id" value="53">
+                    <button class="btn-cart" type="submit">
+                        <i class="fa fa-cart-plus"></i> Add Cart
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="col-md-3">
+        <div class="product-card">
+            <img class="product-img"
+            src="https://images.unsplash.com/photo-1524678606370-a47ad25cb82a"
+            alt="Boat Speaker">
+
+            <div class="product-body">
+                <div class="product-title">boAt Stone 1200</div>
+                <div class="price">₹4,999</div>
+
+                <form action="/buy/" method="POST">
+                    {% csrf_token %}
+                    <input type="hidden" name="product_id" value="54">
+                    <button class="btn-buy" type="submit">
+                        <i class="fa fa-bolt"></i> Buy Now
+                    </button>
+                </form>
+
+                <br>
+
+                <form action="/cart/add/" method="POST">
+                    {% csrf_token %}
+                    <input type="hidden" name="product_id" value="54">
+                    <button class="btn-cart" type="submit">
+                        <i class="fa fa-cart-plus"></i> Add Cart
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="col-md-3">
+        <div class="product-card">
+            <img class="product-img"
+            src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e"
+            alt="Bose Speaker">
+
+            <div class="product-body">
+                <div class="product-title">Bose SoundLink Flex</div>
+                <div class="price">₹14,999</div>
+
+                <form action="/buy/" method="POST">
+                    {% csrf_token %}
+                    <input type="hidden" name="product_id" value="55">
+                    <button class="btn-buy" type="submit">
+                        <i class="fa fa-bolt"></i> Buy Now
+                    </button>
+                </form>
+
+                <br>
+
+                <form action="/cart/add/" method="POST">
+                    {% csrf_token %}
+                    <input type="hidden" name="product_id" value="55">
+                    <button class="btn-cart" type="submit">
+                        <i class="fa fa-cart-plus"></i> Add Cart
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+</div>
+</div>
+
+<div class="bottom-back">
+    <a href="/home/">
+        <i class="fa fa-arrow-left"></i> Back to Previous Page
+    </a>
+</div>
+
+</body>
+</html>

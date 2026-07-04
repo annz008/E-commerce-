@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>UPI Payment</title>
+</head>
+<body>
+
+<h2>Scan QR Code to Pay</h2>
+
+<img src="/static/images/payment_qr.png"
+     width="300"
+     height="300">
+
+<br><br>
+
+<form action="{% url 'payment_success' %}" method="POST">
+    {% csrf_token %}
+    <button type="submit">
+        I Have Paid
+    </button>
+</form>
+
+</body>
+</html>

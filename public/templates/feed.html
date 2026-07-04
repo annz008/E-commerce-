@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Customer Feedback</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+}
+
+.feedback-container{
+    width:500px;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.2);
+    text-align:center;
+}
+
+.feedback-container h1{
+    color:#333;
+    margin-bottom:10px;
+}
+
+.feedback-container p{
+    color:#666;
+    margin-bottom:25px;
+}
+
+.input-group{
+    margin-bottom:20px;
+    text-align:left;
+}
+
+.input-group label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:600;
+    color:#444;
+}
+
+.input-group input,
+.input-group textarea{
+    width:100%;
+    padding:12px;
+    border:2px solid #ddd;
+    border-radius:10px;
+    outline:none;
+    transition:0.3s;
+}
+
+.input-group input:focus,
+.input-group textarea:focus{
+    border-color:#4facfe;
+}
+
+.rating{
+    margin:20px 0;
+    font-size:30px;
+    color:#ffc107;
+    cursor:pointer;
+}
+
+.rating span:hover{
+    transform:scale(1.2);
+}
+
+.send-btn{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(135deg,#28a745,#20c997);
+    color:white;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.send-btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 20px rgba(40,167,69,0.4);
+}
+
+.thank-you{
+    margin-top:15px;
+    color:#28a745;
+    font-weight:bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="feedback-container">
+
+<h1>💬 We Value Your Feedback</h1>
+
+<p>Your opinion helps us improve our service and provide a better shopping experience.</p>
+
+   
+<form method="POST">
+    {% csrf_token %}
+
+    <div class="input-group">
+        <label>Your Name</label>
+        <input type="text" name="name" placeholder="Enter your name">
+    </div>
+
+    <div class="input-group">
+        <label>Your Feedback</label>
+        <textarea rows="5"
+                  name="message"
+                  placeholder="Share your experience with us...">
+        </textarea>
+    </div>
+<button type="button"
+        onclick="window.location.href='/send/'"
+        class="send-btn">
+    📩 Send Feedback
+</button>
+</form>
+
+</body>
+</html>

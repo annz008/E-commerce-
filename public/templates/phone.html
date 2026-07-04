@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smartphones Collection - E-Shop</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+body{
+    background:#f4f6f9;
+    font-family:Segoe UI;
+}
+
+/* HEADER */
+.header{
+    background:linear-gradient(135deg,#0d6efd,#6610f2);
+    color:white;
+    padding:20px;
+    text-align:center;
+    position:relative;
+}
+
+.header h1{
+    margin:0;
+    font-weight:700;
+}
+
+/* BACK BUTTON */
+.back-btn{
+    position:absolute;
+    left:20px;
+    top:20px;
+    background:white;
+    color:#0d6efd;
+    border:none;
+    padding:8px 15px;
+    border-radius:8px;
+    font-weight:600;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.back-btn:hover{
+    background:#e9ecef;
+}
+
+/* CONTAINER */
+.container{
+    margin-top:30px;
+}
+
+/* PRODUCT CARD */
+.product-card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.product-card:hover{
+    transform:translateY(-5px);
+}
+
+.product-img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.product-body{
+    padding:15px;
+}
+
+.product-title{
+    font-size:18px;
+    font-weight:600;
+}
+
+.price{
+    color:#198754;
+    font-size:20px;
+    font-weight:700;
+    margin:10px 0;
+}
+
+/* BUTTONS */
+.btn-cart{
+    background:#ffc107;
+    border:none;
+    padding:8px 12px;
+    border-radius:8px;
+    font-weight:600;
+    width:100%;
+    margin-bottom:8px;
+}
+
+.btn-cart:hover{
+    background:#e0a800;
+}
+
+.btn-buy{
+    background:#dc3545;
+    border:none;
+    padding:8px 12px;
+    border-radius:8px;
+    font-weight:600;
+    color:white;
+    width:100%;
+}
+
+.btn-buy:hover{
+    background:#bb2d3b;
+}
+
+/* FOOTER BACK */
+.bottom-back{
+    text-align:center;
+    margin:40px 0;
+}
+
+.bottom-back a{
+    background:#0d6efd;
+    color:white;
+    padding:10px 20px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:600;
+}
+
+.bottom-back a:hover{
+    background:#0b5ed7;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+
+    <a href="javascript:history.back()" class="back-btn">
+        <i class="fa fa-arrow-left"></i> Back
+    </a>
+
+    <h1>📱 Premium Smartphones Collection</h1>
+    <p>Latest Android & iOS Smartphones</p>
+</div>
+
+<!-- PRODUCTS -->
+<div class="container">
+    <div class="row g-4">
+
+        <!-- PRODUCT 1 -->
+        <div class="col-md-3">
+            <div class="product-card">
+
+                <img class="product-img" src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9" alt="iPhone">
+
+                <div class="product-body">
+                    <div class="product-title">iPhone 14 Pro</div>
+                    <div class="price">₹1,29,999</div>
+
+                    <form method="POST" action="/add-to-cart/">
+                        <input type="hidden" name="product_id" value="1">
+                        <button class="btn-cart"><i class="fa fa-cart-plus"></i> Add to Cart</button>
+                    </form>
+
+                    <form method="POST" action="/buy-now/">
+                        <input type="hidden" name="product_id" value="1">
+                        <button class="btn-buy"><i class="fa fa-bolt"></i> Buy Now</button>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- PRODUCT 2 -->
+        <div class="col-md-3">
+            <div class="product-card">
+
+                <img class="product-img" src="https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5" alt="Samsung">
+
+                <div class="product-body">
+                    <div class="product-title">Samsung Galaxy S24</div>
+                    <div class="price">₹89,999</div>
+
+                    <form method="POST" action="/add-to-cart/">
+                        <input type="hidden" name="product_id" value="2">
+                        <button class="btn-cart"><i class="fa fa-cart-plus"></i> Add to Cart</button>
+                    </form>
+
+                    <form method="POST" action="/buy-now/">
+                        <input type="hidden" name="product_id" value="2">
+                        <button class="btn-buy"><i class="fa fa-bolt"></i> Buy Now</button>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- PRODUCT 3 -->
+        <div class="col-md-3">
+            <div class="product-card">
+
+                <img class="product-img" src="https://images.unsplash.com/photo-1598327105666-5b89351aff97" alt="OnePlus">
+
+                <div class="product-body">
+                    <div class="product-title">OnePlus 12</div>
+                    <div class="price">₹64,999</div>
+
+                    <form method="POST" action="/add-to-cart/">
+                        <input type="hidden" name="product_id" value="3">
+                        <button class="btn-cart"><i class="fa fa-cart-plus"></i> Add to Cart</button>
+                    </form>
+
+                    <form method="POST" action="/buy-now/">
+                        <input type="hidden" name="product_id" value="3">
+                        <button class="btn-buy"><i class="fa fa-bolt"></i> Buy Now</button>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- PRODUCT 4 -->
+        <div class="col-md-3">
+            <div class="product-card">
+
+                <img class="product-img" src="https://images.unsplash.com/photo-1580910051074-3eb694886505" alt="Google Pixel">
+
+                <div class="product-body">
+                    <div class="product-title">Google Pixel 8</div>
+                    <div class="price">₹72,999</div>
+
+                    <form method="POST" action="/add-to-cart/">
+                        <input type="hidden" name="product_id" value="4">
+                        <button class="btn-cart"><i class="fa fa-cart-plus"></i> Add to Cart</button>
+                    </form>
+
+                    <form method="POST" action="/buy-now/">
+                        <input type="hidden" name="product_id" value="4">
+                        <button class="btn-buy"><i class="fa fa-bolt"></i> Buy Now</button>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+
+<div class="bottom-back">
+    <a href="javascript:history.back()">
+        <i class="fa fa-arrow-left"></i> Back to Previous Page
+    </a>
+</div>
+
+</body>
+</html>

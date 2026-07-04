@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop Categories</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+}
+
+/* Header */
+
+.header{
+    background:linear-gradient(135deg,#0d6efd,#00c6ff);
+    color:white;
+    padding:20px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+}
+
+.home-btn{
+    background:white;
+    color:#0d6efd;
+    text-decoration:none;
+    padding:12px 20px;
+    border-radius:10px;
+    font-weight:600;
+}
+
+/* Hero */
+
+.hero{
+    height:280px;
+    background:
+    linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.4)),
+    url('https://images.unsplash.com/photo-1607082349566-187342175e2f?w=1600');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:55px;
+}
+
+.hero p{
+    font-size:20px;
+}
+
+/* Categories */
+
+.container{
+    width:90%;
+    max-width:1400px;
+    margin:50px auto;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:40px;
+    color:#333;
+}
+
+.category-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.category-card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    text-decoration:none;
+    color:#333;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    transition:.4s;
+}
+
+.category-card:hover{
+    transform:translateY(-8px);
+}
+
+.category-card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.category-info{
+    padding:20px;
+    text-align:center;
+}
+
+.category-info i{
+    font-size:35px;
+    color:#0d6efd;
+    margin-bottom:10px;
+}
+
+.category-info h3{
+    margin-top:10px;
+}
+
+/* Footer */
+
+.footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:60px;
+}
+
+</style>
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">
+        <i class="fas fa-layer-group"></i> Categories
+    </div>
+
+    <a href="/home/" class="home-btn">
+        <i class="fas fa-home"></i> Back Home
+    </a>
+</header>
+
+<section class="hero">
+    <div>
+        <h1>Shop By Category</h1>
+        <p>Explore thousands of products across multiple categories</p>
+    </div>
+</section>
+
+<div class="container">
+
+<h2 class="title">Popular Categories</h2>
+
+<div class="category-grid">
+
+<a href="/tshirt/" class="category-card">
+<img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800">
+<div class="category-info">
+<i class="fas fa-shirt"></i>
+<h3>T-Shirts</h3>
+</div>
+</a>
+
+<a href="/shirt/" class="category-card">
+<img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=800">
+<div class="category-info">
+<i class="fas fa-user-tie"></i>
+<h3>Shirts</h3>
+</div>
+</a>
+
+<a href="/jeans/" class="category-card">
+<img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=800">
+<div class="category-info">
+<i class="fas fa-person"></i>
+<h3>Jeans</h3>
+</div>
+</a>
+
+<a href="/shoe/" class="category-card">
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800">
+<div class="category-info">
+<i class="fas fa-shoe-prints"></i>
+<h3>Shoes</h3>
+</div>
+</a>
+
+<a href="/phone/" class="category-card">
+<img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800">
+<div class="category-info">
+<i class="fas fa-mobile-screen"></i>
+<h3>Smart Phones</h3>
+</div>
+</a>
+
+<a href="/lap/" class="category-card">
+<img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800">
+<div class="category-info">
+<i class="fas fa-laptop"></i>
+<h3>Laptops</h3>
+</div>
+</a>
+
+<a href="/head/" class="category-card">
+<img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800">
+<div class="category-info">
+<i class="fas fa-headphones"></i>
+<h3>Headphones</h3>
+</div>
+</a>
+
+<a href="/wh/" class="category-card">
+<img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800">
+<div class="category-info">
+<i class="fas fa-headphones-simple"></i>
+<h3>Wired Headphones</h3>
+</div>
+</a>
+
+<a href="/b/" class="category-card">
+<img src="https://images.unsplash.com/photo-1589003077984-894e133dabab?w=800">
+<div class="category-info">
+<i class="fas fa-volume-high"></i>
+<h3>Bluetooth Speakers</h3>
+</div>
+</a>
+
+<a href="/smart/" class="category-card">
+<img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=800">
+<div class="category-info">
+<i class="fas fa-clock"></i>
+<h3>Smart Watches</h3>
+</div>
+</a>
+
+<a href="/camera/" class="category-card">
+<img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800">
+<div class="category-info">
+<i class="fas fa-camera"></i>
+<h3>Cameras</h3>
+</div>
+</a>
+
+<a href="/game/" class="category-card">
+<img src="https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=800">
+<div class="category-info">
+<i class="fas fa-gamepad"></i>
+<h3>Gaming Consoles</h3>
+</div>
+</a>
+
+<a href="#" class="category-card">
+<img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800">
+<div class="category-info">
+<i class="fas fa-male"></i>
+<h3>Men's Fashion</h3>
+</div>
+</a>
+
+<a href="#" class="category-card">
+<img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=800">
+<div class="category-info">
+<i class="fas fa-female"></i>
+<h3>Women's Fashion</h3>
+</div>
+</a>
+
+<a href="#" class="category-card">
+<img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=800">
+<div class="category-info">
+<i class="fas fa-blender"></i>
+<h3>Home Appliances</h3>
+</div>
+</a>
+
+<a href="#" class="category-card">
+<img src="https://images.unsplash.com/photo-1612817159949-195b6eb9e31a?w=800">
+<div class="category-info">
+<i class="fas fa-gem"></i>
+<h3>Accessories</h3>
+</div>
+</a>
+
+</div>
+
+</div>
+
+
+
+</body>
+</html>

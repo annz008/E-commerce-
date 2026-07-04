@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E-Shop | About Us</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f7ff;
+    color:#333;
+    overflow-x:hidden;
+}
+
+/* Animated Background */
+.hero{
+    height:100vh;
+    background:linear-gradient(-45deg,#6a11cb,#2575fc,#ff512f,#dd2476);
+    background-size:400% 400%;
+    animation:gradientBG 12s ease infinite;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+@keyframes gradientBG{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.hero-content h1{
+    font-size:4rem;
+    margin-bottom:20px;
+    text-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+
+.hero-content p{
+    font-size:1.3rem;
+    max-width:800px;
+    margin:auto;
+}
+
+.hero-btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 35px;
+    background:white;
+    color:#2575fc;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:600;
+    transition:0.4s;
+}
+
+.hero-btn:hover{
+    background:#222;
+    color:#fff;
+    transform:translateY(-5px);
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+/* Section */
+.section{
+    padding:90px 0;
+}
+
+.section-title{
+    text-align:center;
+    font-size:2.8rem;
+    margin-bottom:20px;
+    color:#2575fc;
+}
+
+.section-text{
+    text-align:center;
+    max-width:900px;
+    margin:auto;
+    font-size:1.1rem;
+    color:#555;
+}
+
+/* About Cards */
+.about-grid{
+    margin-top:50px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.08);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:#6a11cb;
+    margin-bottom:15px;
+}
+
+/* Benefits */
+.benefits{
+    background:linear-gradient(135deg,#2575fc,#6a11cb);
+    color:white;
+}
+
+.benefit-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+    margin-top:50px;
+}
+
+.benefit-card{
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(10px);
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    transition:.4s;
+}
+
+.benefit-card:hover{
+    transform:scale(1.05);
+}
+
+.benefit-card i{
+    font-size:50px;
+    margin-bottom:15px;
+}
+
+/* CEO Section */
+.ceo-section{
+    display:flex;
+    align-items:center;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+.ceo-image{
+    flex:1;
+    text-align:center;
+}
+
+.ceo-image img{
+    width:350px;
+    max-width:100%;
+    border-radius:30px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.2);
+}
+
+.ceo-content{
+    flex:1;
+}
+
+.ceo-content h2{
+    color:#2575fc;
+    margin-bottom:20px;
+}
+
+.ceo-content h3{
+    color:#6a11cb;
+    margin-bottom:15px;
+}
+
+.quote{
+    background:#f8f9ff;
+    padding:25px;
+    border-left:5px solid #2575fc;
+    border-radius:10px;
+    margin-top:20px;
+    font-style:italic;
+}
+
+/* Stats */
+.stats{
+    background:#111827;
+    color:white;
+}
+
+.stats-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:25px;
+    margin-top:50px;
+}
+
+.stat-box{
+    text-align:center;
+    padding:30px;
+}
+
+.stat-box h2{
+    font-size:3rem;
+    color:#00d4ff;
+}
+
+/* Footer */
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+footer p{
+    margin-top:10px;
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+    font-size:2.8rem;
+}
+
+.section-title{
+    font-size:2rem;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<!-- Hero Section -->
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Welcome to E-Shop</h1>
+        <p>
+            Redefining online shopping with innovation, trust, convenience, and a world-class customer experience.
+        </p>
+
+```
+    <a href="#about" class="hero-btn">Discover More</a>
+</div>
+```
+
+</section>
+
+<!-- Emergence -->
+
+<section class="section" id="about">
+    <div class="container">
+
+```
+    <h2 class="section-title">The Emergence of E-Shop</h2>
+
+    <p class="section-text">
+        E-Shop was created with a bold vision to transform digital commerce.
+        Our platform brings together quality products, secure transactions,
+        fast delivery, and exceptional customer service. From fashion and
+        electronics to lifestyle essentials, E-Shop continues to empower
+        customers with an effortless and enjoyable shopping experience.
+    </p>
+
+    <div class="about-grid">
+
+        <div class="card">
+            <h3>🌍 Our Vision</h3>
+            <p>
+                To become the most trusted and customer-centric online marketplace
+                where people discover and purchase products with confidence.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🚀 Our Mission</h3>
+            <p>
+                Deliver superior value through innovation, affordability,
+                reliability, and customer satisfaction.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>💡 Innovation</h3>
+            <p>
+                Leveraging modern technology to provide seamless shopping
+                experiences and personalized recommendations.
+            </p>
+        </div>
+
+    </div>
+
+</div>
+```
+
+</section>
+
+<!-- Benefits -->
+
+<section class="section benefits">
+
+```
+<div class="container">
+
+    <h2 class="section-title" style="color:white;">
+        Benefits for Customers
+    </h2>
+
+    <div class="benefit-grid">
+
+        <div class="benefit-card">
+            <h3>🛍 Wide Product Range</h3>
+            <p>Thousands of quality products across multiple categories.</p>
+        </div>
+
+        <div class="benefit-card">
+            <h3>🔒 Secure Payments</h3>
+            <p>Safe and reliable payment methods with advanced protection.</p>
+        </div>
+
+        <div class="benefit-card">
+            <h3>🚚 Fast Delivery</h3>
+            <p>Quick shipping and order tracking for complete transparency.</p>
+        </div>
+
+        <div class="benefit-card">
+            <h3>💬 24/7 Support</h3>
+            <p>Dedicated customer support whenever you need assistance.</p>
+        </div>
+
+        <div class="benefit-card">
+            <h3>🎁 Exclusive Offers</h3>
+            <p>Special discounts, loyalty rewards, and seasonal promotions.</p>
+        </div>
+
+        <div class="benefit-card">
+            <h3>🔄 Easy Returns</h3>
+            <p>Hassle-free returns and refund policies for peace of mind.</p>
+        </div>
+
+    </div>
+
+</div>
+```
+
+</section>
+
+<!-- CEO -->
+
+<section class="section">
+    <div class="container">
+
+```
+    <div class="ceo-section">
+
+        <div class="ceo-image">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=600" alt="CEO Ran">
+        </div>
+
+        <div class="ceo-content">
+
+            <h2>Meet Our CEO</h2>
+
+            <h3>Ran - Founder & Chief Executive Officer</h3>
+
+            <p>
+               Ran founded E-Shop with a commitment to creating a customer-first
+                digital marketplace. Through leadership, innovation, and a passion
+                for excellence, Ran has guided E-Shop into a trusted destination
+                for online shoppers.
+            </p>
+
+            <div class="quote">
+                "Our mission is not just to sell products, but to create value,
+                build trust, and deliver exceptional experiences that customers
+                remember."
+                <br><br>
+                <strong>- RAN, CEO</strong>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+```
+
+</section>
+
+<!-- Stats -->
+
+<section class="section stats">
+
+```
+<div class="container">
+
+    <h2 class="section-title" style="color:white;">
+        E-Shop at a Glance
+    </h2>
+
+    <div class="stats-grid">
+
+        <div class="stat-box">
+            <h2>50K+</h2>
+            <p>Happy Customers</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>10K+</h2>
+            <p>Products Available</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>99%</h2>
+            <p>Customer Satisfaction</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>24/7</h2>
+            <p>Customer Support</p>
+        </div>
+
+    </div>
+
+</div>
+```
+
+</section>
+
+<footer>
+    <h2>E-Shop</h2>
+    <p>Shop Smart. Shop Secure. Shop with Confidence.</p>
+    <p>&copy; 2026 E-Shop. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wired Headphones Collection</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+body{
+    background:#f4f6f9;
+    font-family:'Segoe UI',sans-serif;
+}
+
+.header{
+    background:linear-gradient(135deg,#0d6efd,#6610f2);
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+.header h1{
+    margin:0;
+    font-weight:700;
+}
+
+.container{
+    margin-top:30px;
+}
+
+.product-card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.product-card:hover{
+    transform:translateY(-5px);
+}
+
+.product-img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.product-body{
+    padding:15px;
+}
+
+.product-title{
+    font-size:18px;
+    font-weight:600;
+}
+
+.price{
+    color:#198754;
+    font-size:20px;
+    font-weight:700;
+    margin:10px 0;
+}
+
+.btn-cart{
+    background:#ffc107;
+    border:none;
+    padding:10px;
+    border-radius:8px;
+    font-weight:600;
+    width:100%;
+    margin-bottom:8px;
+}
+
+.btn-cart:hover{
+    background:#e0a800;
+}
+
+.btn-buy{
+    background:#28a745;
+    border:none;
+    padding:10px;
+    border-radius:8px;
+    font-weight:600;
+    color:white;
+    width:100%;
+}
+
+.btn-buy:hover{
+    background:#218838;
+}
+
+.bottom-back{
+    text-align:center;
+    margin:40px;
+}
+
+.bottom-back a{
+    text-decoration:none;
+    background:#0d6efd;
+    color:white;
+    padding:12px 20px;
+    border-radius:8px;
+}
+
+</style>
+</head>
+<body>
+
+<div class="header">
+    <h1>🎧 Wired Headphones Collection</h1>
+    <p>Premium Wired Headphones from Top Brands</p>
+</div>
+
+<div class="container">
+<div class="row g-4">
+
+    <!-- Product 1 -->
+    <div class="col-md-3">
+        <div class="product-card">
+            <img class="product-img"
+            src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e"
+            alt="Sony Headphones">
+
+            <div class="product-body">
+                <div class="product-title">Sony MDR-ZX110</div>
+                <div class="price">₹999</div>
+
+                <form action="/buy/" method="POST">
+                    {% csrf_token %}
+                    <input type="hidden" name="product_id" value="44">
+                    <button type="submit" class="btn-buy">
+                        <i class="fa fa-bolt"></i> Buy Now
+                    </button>
+                </form>
+
+                <br>
+
+                <form action="/cart/add/" method="POST">
+                    {% csrf_token %}
+                    <input type="hidden" name="product_id" value="44">
+                    <button type="submit" class="btn-cart">
+                        <i class="fa fa-cart-plus"></i> Add Cart
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="col-md-3">
+        <div class="product-card">
+            <img class="product-img"
+            src="https://images.unsplash.com/photo-1484704849700-f032a568e944"
+            alt="JBL">
+
+            <div class="product-body">
+                <div class="product-title">JBL C200SI</div>
+                <div class="price">₹799</div>
+
+                <form action="/buy/" method="POST">
+                    {% csrf_token %}
+                    <input type="hidden" name="product_id" value="45">
+                    <button type="submit" class="btn-buy">
+                        <i class="fa fa-bolt"></i> Buy Now
+                    </button>
+                </form>
+
+                <br>
+
+                <form action="/cart/add/" method="POST">
+                    {% csrf_token %}
+                    <input type="hidden" name="product_id" value="45">
+                    <button type="submit" class="btn-cart">
+                        <i class="fa fa-cart-plus"></i> Add Cart
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="col-md-3">
+        <div class="product-card">
+            <img class="product-img"
+            src="https://images.unsplash.com/photo-1518444065439-e933c06ce9cd"
+            alt="Boat">
+
+            <div class="product-body">
+                <div class="product-title">boAt BassHeads 900</div>
+                <div class="price">₹699</div>
+
+                <form action="/buy/" method="POST">
+                    {% csrf_token %}
+                    <input type="hidden" name="product_id" value="46">
+                    <button type="submit" class="btn-buy">
+                        <i class="fa fa-bolt"></i> Buy Now
+                    </button>
+                </form>
+
+                <br>
+
+                <form action="/cart/add/" method="POST">
+                    {% csrf_token %}
+                    <input type="hidden" name="product_id" value="46">
+                    <button type="submit" class="btn-cart">
+                        <i class="fa fa-cart-plus"></i> Add Cart
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="col-md-3">
+        <div class="product-card">
+            <img class="product-img"
+            src="https://images.unsplash.com/photo-1546435770-a3e426bf472b"
+            alt="Sennheiser">
+
+            <div class="product-body">
+                <div class="product-title">Sennheiser HD 206</div>
+                <div class="price">₹1,499</div>
+
+                <form action="/buy/" method="POST">
+                    {% csrf_token %}
+                    <input type="hidden" name="product_id" value="47">
+                    <button type="submit" class="btn-buy">
+                        <i class="fa fa-bolt"></i> Buy Now
+                    </button>
+                </form>
+
+                <br>
+
+                <form action="/cart/add/" method="POST">
+                    {% csrf_token %}
+                    <input type="hidden" name="product_id" value="47">
+                    <button type="submit" class="btn-cart">
+                        <i class="fa fa-cart-plus"></i> Add Cart
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product 5 -->
+    <div class="col-md-3">
+        <div class="product-card">
+            <img class="product-img"
+            src="https://images.unsplash.com/photo-1583394838336-acd977736f90"
+            alt="Philips">
+
+            <div class="product-body">
+                <div class="product-title">Philips SHL5005</div>
+                <div class="price">₹899</div>
+
+                <form action="/buy/" method="POST">
+                    {% csrf_token %}
+                    <input type="hidden" name="product_id" value="48">
+                    <button type="submit" class="btn-buy">
+                        <i class="fa fa-bolt"></i> Buy Now
+                    </button>
+                </form>
+
+                <br>
+
+                <form action="/cart/add/" method="POST">
+                    {% csrf_token %}
+                    <input type="hidden" name="product_id" value="48">
+                    <button type="submit" class="btn-cart">
+                        <i class="fa fa-cart-plus"></i> Add Cart
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product 6 -->
+    <div class="col-md-3">
+        <div class="product-card">
+            <img class="product-img"
+            src="https://images.unsplash.com/photo-1504274066651-8d31a536b11a"
+            alt="Skullcandy">
+
+            <div class="product-body">
+                <div class="product-title">Skullcandy Riff</div>
+                <div class="price">₹1,299</div>
+
+                <form action="/buy/" method="POST">
+                    {% csrf_token %}
+                    <input type="hidden" name="product_id" value="49">
+                    <button type="submit" class="btn-buy">
+                        <i class="fa fa-bolt"></i> Buy Now
+                    </button>
+                </form>
+
+                <br>
+
+                <form action="/cart/add/"method="POST">
+                    {% csrf_token %}
+                    <input type="hidden" name="product_id" value="49">
+                    <button type="submit" class="btn-cart">
+                        <i class="fa fa-cart-plus"></i> Add Cart
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product 7 -->
+    <div class="col-md-3">
+        <div class="product-card">
+            <img class="product-img"
+            src="https://images.unsplash.com/photo-1572536147248-ac59a8abfa4b"
+            alt="Logitech">
+
+            <div class="product-body">
+                <div class="product-title">Logitech H111 Stereo</div>
+                <div class="price">₹1,099</div>
+
+                <form action="/buy/" method="POST">
+                    {% csrf_token %}
+                    <input type="hidden" name="product_id" value="50">
+                    <button type="submit" class="btn-buy">
+                        <i class="fa fa-bolt"></i> Buy Now
+                    </button>
+                </form>
+
+                <br>
+
+                <form action="/cart/add/" method="POST">
+                    {% csrf_token %}
+                    <input type="hidden" name="product_id" value="50">
+                    <button type="submit" class="btn-cart">
+                        <i class="fa fa-cart-plus"></i> Add Cart
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product 8 -->
+    <div class="col-md-3">
+        <div class="product-card">
+            <img class="product-img"
+            src="https://images.unsplash.com/photo-1524678606370-a47ad25cb82a"
+            alt="Bose">
+
+            <div class="product-body">
+                <div class="product-title">Bose SoundTrue</div>
+                <div class="price">₹2,999</div>
+
+                <form action="/buy/" method="POST">
+                    {% csrf_token %}
+                    <input type="hidden" name="product_id" value="51">
+                    <button type="submit" class="btn-buy">
+                        <i class="fa fa-bolt"></i> Buy Now
+                    </button>
+                </form>
+
+                <br>
+
+                <form action="/cart/add/" method="POST">
+                    {% csrf_token %}
+                    <input type="hidden" name="product_id" value="51">
+                    <button type="submit" class="btn-cart">
+                        <i class="fa fa-cart-plus"></i> Add Cart
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+</div>
+</div>
+
+<div class="bottom-back">
+    <a href="/home/">
+        <i class="fa fa-arrow-left"></i> Back to Previous Page
+    </a>
+</div>
+
+</body>
+</html>
